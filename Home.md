@@ -8,7 +8,11 @@ https://github.com/vimhe/Lobby-System
 2. Buy plugins " Simple Lobby System ", and download it  
 Place the plugin in the project pulgins directory
 
-3. Open example map, and run
+3. modify number of players.
+
+![image](https://github.com/user-attachments/assets/3520a002-8d01-4d73-a14c-048df4096cc1)
+
+4. Open example map, and run
 
 ![image](https://github.com/user-attachments/assets/9b0865de-09a2-4b84-b59f-7749491058d6)
 
