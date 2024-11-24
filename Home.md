@@ -2,7 +2,7 @@
 
 # How to run example project .
 
-1.download github project
+1. download github project
 
 https://github.com/vimhe/Lobby-System
 
