@@ -7,7 +7,12 @@
 https://github.com/vimhe/Lobby-System
 
 2. Buy plugins " Simple Lobby System ", and download it  
-Place the plugin in the project pulgins directory
+create "Plugins" directory,Place the plugin in the directory.
+
+![image](https://github.com/user-attachments/assets/dd99e841-5179-4ba3-9720-3f2b3ec4d80b)
+![image](https://github.com/user-attachments/assets/5b82e07d-247d-4288-8481-a0cce5b0b527)
+
+Right click on .uproject and click Generate Visual Studio project files
 
 3. modify number of players.
 
