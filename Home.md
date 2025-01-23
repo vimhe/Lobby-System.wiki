@@ -2,7 +2,7 @@
 
 # How to run example project .
 
-# UE5.4-ue5.5 Installation Instructions
+## UE5.4-ue5.5 Installation Instructions
 
 1. download github project
 
@@ -16,7 +16,7 @@ create "Plugins" directory,Place the plugin in the directory.
 
 Right click on .uproject and click Generate Visual Studio project files
 
-# UE4.27-ue5.3 Installation Instructions
+## UE4.27-ue5.3 Installation Instructions
 
 Buy plugins " Simple Lobby System ", and add to fab library, install to Engine, and Enable " Simple Lobby System " plugins 
 
