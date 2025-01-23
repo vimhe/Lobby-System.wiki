@@ -18,7 +18,8 @@ Right click on .uproject and click Generate Visual Studio project files
 
 # UE4.27-ue5.3 Installation Instructions
 
-1. Buy plugins " Simple Lobby System ", and add to fab library, install to Engine, and Enable " Simple Lobby System " plugins 
+Buy plugins " Simple Lobby System ", and add to fab library, install to Engine, and Enable " Simple Lobby System " plugins 
+
 
 3. modify number of players.
 
