@@ -2,6 +2,8 @@
 
 # How to run example project .
 
+# UE5.4-ue5.5 Installation Instructions
+
 1. download github project
 
 https://github.com/vimhe/Lobby-System
@@ -13,6 +15,10 @@ create "Plugins" directory,Place the plugin in the directory.
 ![image](https://github.com/user-attachments/assets/5b82e07d-247d-4288-8481-a0cce5b0b527)
 
 Right click on .uproject and click Generate Visual Studio project files
+
+# UE4.27-ue5.3 Installation Instructions
+
+1. Buy plugins " Simple Lobby System ", and add to fab library, install to Engine, and Enable " Simple Lobby System " plugins 
 
 3. modify number of players.
 
